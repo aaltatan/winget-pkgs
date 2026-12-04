@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.9.0.schema.json
+PackageIdentifier: aaltatan.Waraqa
+PackageVersion: 0.1.2
+InstallerType: nullsoft
+Scope: user
+UpgradeBehavior: install
+ReleaseDate: 2026-12-04
+AppsAndFeaturesEntries:
+- DisplayName: Waraqa
+  Publisher: waraqa
+  ProductCode: Waraqa
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/aaltatan/waraqa/releases/download/v0.1.2/Waraqa_0.1.2_x64-setup.exe
+  InstallerSha256: DF743CD9082D6411F99625BBB6C202A5744EDCAADD4F95F8165F85E00BF180A0
+ManifestType: installer
+ManifestVersion: 1.9.0

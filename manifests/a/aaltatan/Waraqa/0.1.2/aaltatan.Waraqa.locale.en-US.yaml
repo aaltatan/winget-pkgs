@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.9.0.schema.json
+PackageIdentifier: aaltatan.Waraqa
+PackageVersion: 0.1.2
+PackageLocale: en-US
+Publisher: aaltatan
+PublisherUrl: https://github.com/aaltatan
+PublisherSupportUrl: https://github.com/aaltatan/waraqa/issues
+PackageName: Waraqa
+PackageUrl: https://aaltatan.github.io/waraqa/
+License: MIT
+LicenseUrl: https://github.com/aaltatan/waraqa/blob/main/LICENSE
+ShortDescription: Sticky notes that float on your Windows desktop and sync through your own Google Drive.
+Description: |-
+  Waraqa (ورقة) puts sticky notes on your Windows desktop: colors, fonts, transparency, always on
+  top, roll-up, groups, reminders, checklists and Arabic-aware search. Notes sync to an Android app
+  through a hidden folder in your own Google Drive, with optional end-to-end encryption.
+Moniker: waraqa
+Tags:
+- notes
+- sticky-notes
+- desktop
+- arabic
+- google-drive
+ReleaseNotesUrl: https://github.com/aaltatan/waraqa/releases/tag/v0.1.2
+ManifestType: defaultLocale
+ManifestVersion: 1.9.0
